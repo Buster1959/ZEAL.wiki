@@ -12,9 +12,9 @@ Core supports virtual equipment and observation. The DHW learner is in a read-on
 
 ## 1. Proposed ZEAL architecture
 
-![ZEAL Core schedules HEAT, DHW, FLOW and DRY through one safety gateway](https://raw.githubusercontent.com/Buster1959/ZEAL/feat/core-skeleton/docs/ZEAL_PROPOSED.png)
+![ZEAL Core schedules HEAT, DHW, FLOW and DRY through one safety gateway](https://raw.githubusercontent.com/Buster1959/ZEAL/61e491321a44605a17e000c99d1a4f6837dd3b51/docs/ZEAL_PROPOSED.png)
 
-[Open full size](https://raw.githubusercontent.com/Buster1959/ZEAL/feat/core-skeleton/docs/ZEAL_PROPOSED.png) · [Editable Draw.io source](https://github.com/Buster1959/ZEAL/blob/feat/core-skeleton/docs/ZEAL_PROPOSED.drawio)
+[Open full size](https://raw.githubusercontent.com/Buster1959/ZEAL/61e491321a44605a17e000c99d1a4f6837dd3b51/docs/ZEAL_PROPOSED.png) · [Editable Draw.io source](https://github.com/Buster1959/ZEAL/blob/61e491321a44605a17e000c99d1a4f6837dd3b51/docs/ZEAL_PROPOSED.drawio)
 
 Follow one column from the shared scheduler through an optional module to the safety gateway. Blue arrows carry schedules to modules. Green arrows carry equipment requests back to Core. Manual overrides also pass through the gateway. Physical control remains disabled.
 
